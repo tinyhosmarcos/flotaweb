@@ -1,0 +1,52 @@
+export default [
+    {
+        text: "PLACA DE TRACTO",
+        value: "tractos[0].name",
+        sortable: false,
+        align: "left",
+        show: true,
+    },
+    {
+        text: "PLACA DE CISTERNA",
+        value: "cisterns[0].name",
+        sortable: false,
+        align: "left",
+        show: true,
+    },
+    {
+        text: "EMPRESA DE TRANSPORTE",
+        value: "company.party",
+        sortable: false,
+        align: "left",
+        show: true,
+    },
+    {
+        text: "OPERACIÓN",
+        value: "operation",
+        sortable: false,
+        is_custom: true,
+        align: "left",
+        show: true,
+    },
+    {
+        text: "CREADO EL",
+        value: "created",
+        sortable: false,
+        align: "right",
+        show: true,
+    },
+    {
+        text: "ÚLTIMA MODIFICACIÓN",
+        value: "updated",
+        sortable: false,
+        align: "right",
+        show: true,
+    },
+    {
+        text: "ACTIVO",
+        value: "is_active",
+        sortable: false,
+        align: "right",
+        show: true,
+    },
+]

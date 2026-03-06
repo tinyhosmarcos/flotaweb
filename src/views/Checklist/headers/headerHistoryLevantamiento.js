@@ -1,0 +1,58 @@
+export default [
+    {
+        text: "CHECKLIST (#)",
+        value: "checklist_number",
+        sortable: false,
+        align: "right",
+        show: true,
+    },
+    {
+        text: "CATEGORIA",
+        value: "category",
+        sortable: false,
+        align: "right",
+        show: true,
+    },
+    {
+        text: "CODIGO - NO CONFORMIDAD",
+        value: "non_compliance",
+        sortable: false,
+        align: "right",
+        show: true,
+    },
+    {
+        text: "NO CONFORMIDAD",
+        value: "item",
+        sortable: false,
+        align: "right",
+        show: true,
+    },
+    {
+        text: "COMENTARIO/RAZON RECHAZO",
+        value: "comment_history",
+        sortable: false,
+        align: "left",
+        show: true,
+    },
+    {
+        text: "ESTADO",
+        value: "state",
+        sortable: false,
+        align: "left",
+        show: true,
+    },
+    {
+        text: "FECHA DE CAMBIO",
+        value: "created",
+        sortable: false,
+        align: "left",
+        show: true,
+    },
+    {
+        text: "IMAGEN",
+        value: "images",
+        sortable: false,
+        align: "left",
+        show: true,
+    },
+]

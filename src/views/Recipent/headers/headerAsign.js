@@ -1,0 +1,58 @@
+export default [
+    {
+        text: "EMPRESA CLIENTE",
+        value: "company.name",
+        sortable: false,
+        align: "left",
+        show: true,
+    },
+    {
+        text: "OPERACIÓN",
+        value: "operation",
+        sortable: false,
+        align: "left",
+        show: true,
+    },
+    {
+        text: "EMPRESA DE TRANSPORTE",
+        value: "carrier.name",
+        sortable: false,
+        align: "left",
+        show: true,
+    },
+    {
+        text: "ORIGEN",
+        value: "origin",
+        sortable: false,
+        align: "left",
+        show: true,
+    },
+    {
+        text: "DESTINO",
+        value: "destination",
+        sortable: false,
+        align: "left",
+        show: true,
+    },
+    {
+        text: "FECHA PROGRAMADA",
+        value: "charge_date",
+        sortable: false,
+        align: "right",
+        show: true,
+    },
+    {
+        text: "FECHA DE LLEGADA",
+        value: "planned_date",
+        sortable: false,
+        align: "right",
+        show: true,
+    },
+    {
+        text: "# UNIDADES",
+        sortable: false,
+        value: "number_vehicles",
+        align: "right",
+        show: true,
+    },
+]

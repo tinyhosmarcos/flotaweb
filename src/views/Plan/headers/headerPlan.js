@@ -1,0 +1,52 @@
+export default [
+    { text: '', value: 'data-table-expand', show: true, sortable: false },
+    {
+        text: "OPERACIÓN",
+        value: "operation.name",
+        sortable: false,
+        align: "left",
+        show: true,
+    },
+    {
+        text: "DESTINO",
+        value: "route.destination.name",
+        sortable: false,
+        align: "left",
+        show: true,
+    },
+    {
+        text: "FECHA DE PROGRAMACIÓN",
+        value: "charge_date",
+        sortable: false,
+        align: "right",
+        show: true,
+    },
+    {
+        text: "FECHA DE LLEGADA",
+        value: "planned_date",
+        sortable: false,
+        align: "right",
+        show: true,
+    },
+    {
+        text: "VOLUMEN",
+        value: "volume_format",
+        sortable: false,
+        align: "right",
+        show: true,
+    },
+    {
+        text: "# UNIDADES",
+        value: "number_vehicles",
+        sortable: false,
+        align: "right",
+        show: true,
+    },
+    {
+        text: "# UNIDADES ASIGNADAS",
+        value: "number_vehicles_asigned",
+        sortable: false,
+        align: "right",
+        show: true,
+    },
+]
